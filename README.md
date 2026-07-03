@@ -86,7 +86,19 @@ npm run preview
 ```
 
 ---
+## 🌐 Live Demo
 
+Run the application locally:
+
+**Local URL:**  
+http://localhost:8081/
+
+**Network URL (Same Wi-Fi):**  
+http://10.214.18.107:8081/
+
+> **Note:** The Network URL is accessible only to devices connected to the same local network while the development server is running.
+
+---
 ## 🎯 Use Cases
 
 - AI Chat Assistant
