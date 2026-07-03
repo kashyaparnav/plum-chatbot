@@ -99,6 +99,12 @@ http://10.214.18.107:8081/
 > **Note:** The Network URL is accessible only to devices connected to the same local network while the development server is running.
 
 ---
+## 📸 Project Preview
+
+<p align="center">
+  <img src="./assets/demo.png" alt="Plum Chatbot Preview" width="900"/>
+</p>
+
 ## 🎯 Use Cases
 
 - AI Chat Assistant
