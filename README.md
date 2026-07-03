@@ -102,7 +102,7 @@ http://10.214.18.107:8081/
 ## 📸 Project Preview
 
 <p align="center">
-  <img src="./assets/demo.png" alt="Plum Chatbot Preview" width="900"/>
+  <img src="./assets/chatbot-preview.png" alt="Plum Chatbot UI" width="700"/>
 </p>
 
 ## 🎯 Use Cases
